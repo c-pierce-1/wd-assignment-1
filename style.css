@@ -1,0 +1,46 @@
+body {
+    background-color: white;
+    font-size: 11pt;
+    font-family: Georgia, serif;
+    color: #404040;
+}
+
+h1 {
+    font-weight: bold;
+    font-size: 22pt;
+    text-align: center;
+    text-decoration: underline;
+}
+
+.subheading {
+    font-weight: normal;
+    font-size: 18pt;
+    text-align: left;
+    text-decoration: underline;
+}
+
+a {
+    color: #A4A400;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+ul li::before {
+    content: "";
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background-image: url("images/warning.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-right: 10px;
+}
+
+blockquote {
+    font-style: italic;
+    color: #FFFFA8;
+
+}
